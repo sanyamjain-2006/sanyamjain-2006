@@ -1,7 +1,7 @@
 # Hi 👋, I'm Sanyam Jain
 
 🎓 B.Tech Student  
-🤖 Aspiring Machine Learning Engineer  
+🤖 Aspiring AIML Engineer  
 📍 India  
 
 ## 🚀 About Me
