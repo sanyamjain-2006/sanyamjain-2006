@@ -10,7 +10,7 @@
 - Focused on ML Internship in 2026
 
 ## 🛠 Tech Stack
-Python | Pandas | NumPy | Scikit-learn | Matplotlib | Seaborn | Git
+Python | Pandas | NumPy | Scikit-learn | Matplotlib | Seaborn | Git | Langchain | LangGraph
 
 ## 📌 Featured Projects
 - Credit Card Fraud Detection
